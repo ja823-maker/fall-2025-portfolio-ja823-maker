@@ -15,6 +15,7 @@ kramdown:
 header_pages:
   - cv.md
   - cuad.md
+  - 4272_blade_design.md
   - 3270_analysis.md
   - 3230_fmd.md
   - 3260_suspension_analysis.md

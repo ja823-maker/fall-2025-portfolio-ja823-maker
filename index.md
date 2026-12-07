@@ -20,6 +20,10 @@ subtitle: "Mechanical Engineering @ Cornell University"
       <a href="{{ '/cv/' | relative_url }}" class="btn">View CV page</a>
     </p>
 
+    <h2>Featured project</h2>
+    <p><a href="{{ '/blade-design/' | relative_url }}"><strong>Wind turbine blade design</strong></a><br>
+    CAD development and wind-tunnel evaluation of a twisted turbine blade. Our team recorded 2.962 W of shaft power across eight wind-speed sweeps.</p>
+
     <h2>Highlights</h2>
     <ul>
       <li>President & Full Team Technical Lead — Cornell University Autonomous Drone</li>
